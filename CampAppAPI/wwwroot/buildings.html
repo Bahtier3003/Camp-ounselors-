@@ -1,0 +1,117 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лагерь: Вожатые - Корпуса</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="manifest" href="/manifest.json">
+</head>
+<body>
+    <div class="app-container">
+        <div class="header">
+            <h1>🏕️ Лагерь: Вожатые</h1>
+            <div class="user-info">
+                <span id="userName"></span>
+                <button onclick="toggleTheme()" class="theme-toggle" title="Светлая/Темная тема">
+                    <span id="themeIcon">🌙</span>
+                </button>
+                <button onclick="toggleAccessibility()" class="accessibility-toggle" title="Режим для слабовидящих">
+                    👁️
+                </button>
+                <button onclick="logout()" class="btn-logout">Выйти</button>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <nav class="nav-menu">
+                <a href="/dashboard.html" class="nav-link">📊 Дашборд</a>
+                <a href="/buildings.html" class="nav-link active">🏢 Корпуса</a>
+                <a href="/counselors.html" class="nav-link">👥 Вожатые</a>
+                <a href="/reports.html" class="nav-link">📋 Отчеты</a>
+                <a href="/profile.html" class="nav-link">👤 Профиль</a>
+            </nav>
+            </nav>
+        </nav>
+
+        <div class="content">
+            <h2>Выберите корпус</h2>
+            <div id="buildingsGrid" class="buildings-grid">
+                <div class="loading">Загрузка...</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal для этажей -->
+    <div id="floorModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h3 id="modalTitle"></h3>
+            <div id="floorsList"></div>
+        </div>
+    </div>
+
+    <!-- Модальное окно создания/редактирования отряда -->
+    <div id="createSquadModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeCreateSquadModal()">&times;</span>
+            <h3 id="createSquadModalTitle">Создание отряда</h3>
+            <div class="form-group">
+                <label>Номер отряда:</label>
+                <input type="number" id="squadNumber" placeholder="Введите номер отряда">
+            </div>
+            <div class="form-group">
+                <label>Номер смены:</label>
+                <input type="text" id="squadShiftNumber" placeholder="Например: 1, 2, 3 или Летняя">
+            </div>
+            <div class="form-group">
+                <label>Период смены:</label>
+                <input type="text" id="squadShiftPeriod" placeholder="Например: 01.06.2024 - 21.06.2024">
+            </div>
+            <div class="form-group">
+                <label>Количество детей:</label>
+                <input type="number" id="squadChildrenCount" placeholder="Введите количество детей">
+            </div>
+            <div class="form-group">
+                <label>Корпус:</label>
+                <input type="text" id="squadBuilding" readonly>
+            </div>
+            <div class="form-group">
+                <label>Этаж:</label>
+                <input type="text" id="squadFloor" readonly>
+            </div>
+            <div class="form-group">
+                <label>Комнаты:</label>
+                <input type="text" id="squadRooms" readonly>
+            </div>
+            <div class="form-group">
+                <label>Назначить вожатых:</label>
+                <div id="counselorsCheckboxes" class="counselors-checkboxes"></div>
+            </div>
+            <button class="btn-primary" onclick="saveSquad()" id="saveSquadBtn">Создать отряд</button>
+        </div>
+    </div>
+
+    <!-- Модальное окно деталей отряда -->
+    <div id="squadDetailsModal" class="modal" style="display: none;">
+        <div class="modal-content" style="max-width: 500px;">
+            <span class="close" onclick="closeSquadDetailsModal()">&times;</span>
+            <h3 id="squadDetailsTitle">Детали отряда</h3>
+            <div id="squadDetailsContent"></div>
+        </div>
+    </div>
+
+    <!-- Модальное окно деталей вожатого -->
+    <div id="counselorDetailsModal" class="modal" style="display: none;">
+        <div class="modal-content" style="max-width: 450px;">
+            <span class="close" onclick="closeCounselorDetailsModal()">&times;</span>
+            <h3 id="counselorDetailsTitle">Информация о вожатом</h3>
+            <div id="counselorDetailsContent"></div>
+        </div>
+    </div>
+
+    <script src="/js/auth.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+</html>

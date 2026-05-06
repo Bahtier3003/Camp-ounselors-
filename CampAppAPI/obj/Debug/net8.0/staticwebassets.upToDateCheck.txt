@@ -1,0 +1,17 @@
+wwwroot\buildings.html
+wwwroot\counselors.html
+wwwroot\css\style.css
+wwwroot\dashboard.html
+wwwroot\index.html
+wwwroot\js\api.js
+wwwroot\js\app.js
+wwwroot\js\counselors.js
+wwwroot\js\dashboard.js
+wwwroot\js\profile.js
+wwwroot\js\reports.js
+wwwroot\login.html
+wwwroot\manifest.json
+wwwroot\profile.html
+wwwroot\reports.html
+wwwroot\sw.js
+wwwroot\js\auth.js

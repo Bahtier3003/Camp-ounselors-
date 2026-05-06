@@ -1,0 +1,6 @@
+@CampAppAPI_HostAddress = http://localhost:5126 
+
+GET {{CampAppAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,86 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лагерь: Вожатые - Профиль</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="manifest" href="/manifest.json">
+</head>
+<body>
+    <div class="app-container">
+        <div class="header">
+            <h1>🏕️ Лагерь: Вожатые</h1>
+            <div class="user-info">
+                <span id="userName"></span>
+                <button onclick="toggleTheme()" class="theme-toggle" title="Светлая/Темная тема">
+                    <span id="themeIcon">🌙</span>
+                </button>
+                <button onclick="toggleAccessibility()" class="accessibility-toggle" title="Режим для слабовидящих">
+                    👁️
+                </button>
+                <button onclick="logout()" class="btn-logout">Выйти</button>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <nav class="nav-menu">
+                <a href="/dashboard.html" class="nav-link">📊 Дашборд</a>
+                <a href="/buildings.html" class="nav-link">🏢 Корпуса</a>
+                <a href="/counselors.html" class="nav-link">👥 Вожатые</a>
+                <a href="/reports.html" class="nav-link">📋 Отчеты</a>
+                <a href="/profile.html" class="nav-link active">👤 Профиль</a>
+            </nav>
+        </nav>
+
+        <div class="content">
+            <div class="page-header">
+                <h2>👤 Личный кабинет</h2>
+            </div>
+
+            <div class="profile-card">
+                <div class="form-group">
+                    <label>Логин (Email)</label>
+                    <input type="text" id="profileLogin" readonly disabled>
+                </div>
+                <div class="form-group">
+                    <label>ФИО *</label>
+                    <input type="text" id="profileFullName" placeholder="Введите ваше ФИО">
+                </div>
+                <div class="form-group">
+                    <label>Должность</label>
+                    <input type="text" id="profilePosition" placeholder="Вожатый">
+                </div>
+                <div class="form-group">
+                    <label>Телефон</label>
+                    <input type="tel" id="profilePhone" placeholder="+7 999 123-45-67">
+                </div>
+
+                <button class="btn-primary" onclick="updateProfile()">💾 Сохранить изменения</button>
+
+                <hr style="margin: 20px 0;">
+
+                <h3>🔐 Смена пароля</h3>
+                <div class="form-group">
+                    <label>Текущий пароль *</label>
+                    <input type="password" id="currentPassword" placeholder="Введите текущий пароль">
+                </div>
+                <div class="form-group">
+                    <label>Новый пароль *</label>
+                    <input type="password" id="newPassword" placeholder="Введите новый пароль">
+                </div>
+                <div class="form-group">
+                    <label>Подтверждение пароля *</label>
+                    <input type="password" id="confirmPassword" placeholder="Подтвердите новый пароль">
+                </div>
+                <button class="btn-primary" onclick="changePassword()">🔑 Сменить пароль</button>
+
+                <div id="profileMessage" class="message" style="display: none;"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/auth.js"></script>
+    <script src="/js/profile.js"></script>
+</body>
+</html>

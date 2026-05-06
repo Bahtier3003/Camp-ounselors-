@@ -1,0 +1,156 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Лагерь: Система управления вожатыми</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#667eea">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Вожатые">
+    <link rel="apple-touch-icon" href="/images/icon-192.png">
+</head>
+<body>
+    <!-- Анимированный фон -->
+    <div class="auth-bg">
+        <div class="bg-bubble bg-bubble-1"></div>
+        <div class="bg-bubble bg-bubble-2"></div>
+        <div class="bg-bubble bg-bubble-3"></div>
+        <div class="bg-bubble bg-bubble-4"></div>
+        <div class="bg-bubble bg-bubble-5"></div>
+        <div class="bg-bubble bg-bubble-6"></div>
+        <div class="bg-bubble bg-bubble-7"></div>
+        <div class="bg-bubble bg-bubble-8"></div>
+    </div>
+
+    <div class="auth-page">
+        <div class="auth-card">
+            <div class="auth-logo">
+                <div class="logo-icon">🏕️</div>
+                <h1>Лагерь: Вожатые</h1>
+                <p>Система управления персоналом</p>
+            </div>
+
+            <!-- Табы -->
+            <div class="auth-tabs">
+                <button class="tab-btn active" onclick="switchTab('login')">Вход</button>
+                <button class="tab-btn" onclick="switchTab('register')">Регистрация</button>
+            </div>
+
+            <!-- Форма входа -->
+            <div id="loginForm" class="auth-form active">
+                <div class="input-field">
+                    <span class="field-icon">👤</span>
+                    <input type="text" id="login" placeholder="Логин" autocomplete="username">
+                </div>
+                <div class="input-field">
+                    <span class="field-icon">🔒</span>
+                    <input type="password" id="password" placeholder="Пароль" autocomplete="current-password">
+                </div>
+                <button onclick="login()" class="auth-btn">Войти в систему</button>
+                <div id="errorMessage" class="auth-error"></div>
+            </div>
+
+            <!-- Форма регистрации -->
+            <div id="registerForm" class="auth-form">
+                <div class="input-field">
+                    <span class="field-icon">👤</span>
+                    <input type="text" id="regLogin" placeholder="Логин *">
+                </div>
+                <div class="input-field">
+                    <span class="field-icon">🔒</span>
+                    <input type="password" id="regPassword" placeholder="Пароль *">
+                </div>
+                <div class="input-field">
+                    <span class="field-icon">📝</span>
+                    <input type="text" id="regFullName" placeholder="ФИО *">
+                </div>
+                <div class="input-field">
+                    <span class="field-icon">💼</span>
+                    <input type="text" id="regPosition" placeholder="Должность">
+                </div>
+                <div class="input-field">
+                    <span class="field-icon">📧</span>
+                    <input type="email" id="regEmail" placeholder="Email">
+                </div>
+                <div class="input-field">
+                    <span class="field-icon">📞</span>
+                    <input type="tel" id="regPhone" placeholder="Телефон">
+                </div>
+                <button onclick="register()" class="auth-btn">Зарегистрироваться</button>
+                <div id="regErrorMessage" class="auth-error"></div>
+                <div id="regSuccessMessage" class="auth-success"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PWA установка -->
+    <div id="installPrompt" class="install-prompt" style="display: none;">
+        <p>📱 Установите приложение на телефон</p>
+        <button onclick="installPWA()">Установить</button>
+        <button onclick="closeInstallPrompt()">✕</button>
+    </div>
+
+    <script src="/js/auth.js"></script>
+    <script>
+        // Переключение между формами
+        function switchTab(tab) {
+            const loginForm = document.getElementById('loginForm');
+            const registerForm = document.getElementById('registerForm');
+            const tabs = document.querySelectorAll('.tab-btn');
+
+            if (tab === 'login') {
+                loginForm.classList.add('active');
+                registerForm.classList.remove('active');
+                tabs[0].classList.add('active');
+                tabs[1].classList.remove('active');
+                // Очищаем сообщения
+                document.getElementById('errorMessage').className = 'auth-error';
+                document.getElementById('regErrorMessage').className = 'auth-error';
+                document.getElementById('regSuccessMessage').className = 'auth-success';
+            } else {
+                loginForm.classList.remove('active');
+                registerForm.classList.add('active');
+                tabs[0].classList.remove('active');
+                tabs[1].classList.add('active');
+                // Очищаем сообщения
+                document.getElementById('errorMessage').className = 'auth-error';
+                document.getElementById('regErrorMessage').className = 'auth-error';
+                document.getElementById('regSuccessMessage').className = 'auth-success';
+            }
+        }
+
+        // PWA установка
+        let deferredPrompt;
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            document.getElementById('installPrompt').style.display = 'flex';
+        });
+
+        function installPWA() {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                deferredPrompt.userChoice.then(() => {
+                    deferredPrompt = null;
+                    document.getElementById('installPrompt').style.display = 'none';
+                });
+            }
+        }
+
+        function closeInstallPrompt() {
+            document.getElementById('installPrompt').style.display = 'none';
+        }
+
+        // Регистрация Service Worker
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js')
+                .then(reg => console.log('SW registered:', reg))
+                .catch(err => console.log('SW error:', err));
+        }
+    </script>
+</body>
+</html>

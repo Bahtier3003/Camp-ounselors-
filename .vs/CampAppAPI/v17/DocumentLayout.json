@@ -1,0 +1,663 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\js\\auth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\js\\auth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\js\\reports.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\js\\reports.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\reports.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\reports.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\counselors.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\counselors.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\profile.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\profile.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\js\\profile.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\js\\profile.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\controllers\\buildingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\controllers\\buildingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\controllers\\counselorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\controllers\\counselorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\controllers\\squadscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\controllers\\squadscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\models\\counselor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\models\\counselor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\models\\squad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\models\\squad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\js\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\js\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\dtos\\squaddtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\dtos\\squaddtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\buildings.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\buildings.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\js\\dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\js\\dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\js\\counselors.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\js\\counselors.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\manifest.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\manifest.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\dtos\\counselordtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\dtos\\counselordtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Migrations\\20260428211913_AddPasswordHash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CampAppAPI\\Migrations\\20260428211913_AddPasswordHash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Migrations\\20260428212022_AddPasswordHash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CampAppAPI\\Migrations\\20260428212022_AddPasswordHash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\campappapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\campappapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\sw.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\sw.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\models\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\models\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\wwwroot\\js\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\wwwroot\\js\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\campappapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\campappapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\dtos\\buildingdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\dtos\\buildingdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\migrations\\20260428212356_addpasswordhash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\migrations\\20260428212356_addpasswordhash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|f:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\campappapi\\campappapi\\migrations\\20260428212333_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05B99EC-8D0A-4C75-A18F-AA550A07165F}|CampAppAPI\\CampAppAPI.csproj|solutionrelative:campappapi\\migrations\\20260428212333_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "reports.js",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\js\\reports.js",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\js\\reports.js",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\js\\reports.js",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\js\\reports.js",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAAwN4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-30T14:09:06.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "reports.html",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\reports.html",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\reports.html",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\reports.html",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\reports.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-30T14:08:46.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CampAppAPI\\Properties\\launchSettings.json",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CampAppAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwBYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-28T23:57:03.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20260428212356_AddPasswordHash.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Migrations\\20260428212356_AddPasswordHash.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\Migrations\\20260428212356_AddPasswordHash.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Migrations\\20260428212356_AddPasswordHash.cs",
+              "RelativeToolTip": "CampAppAPI\\Migrations\\20260428212356_AddPasswordHash.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:23:56.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20260428212333_InitialCreate.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Migrations\\20260428212333_InitialCreate.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\Migrations\\20260428212333_InitialCreate.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Migrations\\20260428212333_InitialCreate.cs",
+              "RelativeToolTip": "CampAppAPI\\Migrations\\20260428212333_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:23:33.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20260428212022_AddPasswordHash.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Migrations\\20260428212022_AddPasswordHash.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\Migrations\\20260428212022_AddPasswordHash.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Migrations\\20260428212022_AddPasswordHash.cs",
+              "RelativeToolTip": "CampAppAPI\\Migrations\\20260428212022_AddPasswordHash.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:20:22.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20260428211913_AddPasswordHash.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Migrations\\20260428211913_AddPasswordHash.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\Migrations\\20260428211913_AddPasswordHash.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Migrations\\20260428211913_AddPasswordHash.cs",
+              "RelativeToolTip": "CampAppAPI\\Migrations\\20260428211913_AddPasswordHash.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:19:13.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "dashboard.js",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\js\\dashboard.js",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\js\\dashboard.js",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\js\\dashboard.js",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\js\\dashboard.js",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAjwK8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-28T21:07:19.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "dashboard.html",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\dashboard.html",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\dashboard.html",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\dashboard.html",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\dashboard.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-28T21:06:59.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "profile.js",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\js\\profile.js",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\js\\profile.js",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\js\\profile.js",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\js\\profile.js",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAswOcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-10T18:12:35.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "profile.html",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\profile.html",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\profile.html",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\profile.html",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\profile.html",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-10T18:12:11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "counselors.js",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\js\\counselors.js",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\js\\counselors.js",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\js\\counselors.js",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\js\\counselors.js",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAWwGgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-10T17:27:43.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "counselors.html",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\counselors.html",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\counselors.html",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\counselors.html",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\counselors.html",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-10T17:27:16.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "buildings.html",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\buildings.html",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\buildings.html",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\buildings.html",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\buildings.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-10T17:01:37.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "sw.js",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\sw.js",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\sw.js",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\sw.js",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\sw.js",
+              "ViewState": "AgIAABEAAAAAAAAAAADwv0gAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-10T16:56:50.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "manifest.json",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\manifest.json",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\manifest.json",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\manifest.json",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\manifest.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-10T16:56:39.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "app.js",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\js\\app.js",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\js\\app.js",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\js\\app.js",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\js\\app.js",
+              "ViewState": "AgIAAEUDAAAAAAAAAAAawFoDAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-10T16:56:28.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "auth.js",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\js\\auth.js",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\js\\auth.js",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\js\\auth.js",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\js\\auth.js",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAgwJwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-10T16:56:17.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "api.js",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\js\\api.js",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\js\\api.js",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\js\\api.js",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\js\\api.js",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAYwH8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-10T16:56:02.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "style.css",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\css\\style.css",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\css\\style.css",
+              "ViewState": "AgIAAIMHAAAAAAAAAAAYwLEHAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-10T16:55:33.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "login.html",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\login.html",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\login.html",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\login.html",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\login.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-10T16:55:01.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "index.html",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "CampAppAPI\\wwwroot\\index.html",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\wwwroot\\index.html",
+              "RelativeToolTip": "CampAppAPI\\wwwroot\\index.html",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAIUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-10T16:54:48.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CampAppAPI.http",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\CampAppAPI.http",
+              "RelativeDocumentMoniker": "CampAppAPI\\CampAppAPI.http",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\CampAppAPI.http",
+              "RelativeToolTip": "CampAppAPI\\CampAppAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-10T16:53:23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CampAppAPI.csproj",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\CampAppAPI.csproj",
+              "RelativeDocumentMoniker": "CampAppAPI\\CampAppAPI.csproj",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\CampAppAPI.csproj",
+              "RelativeToolTip": "CampAppAPI\\CampAppAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-10T16:25:49.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "CampAppAPI\\appsettings.json",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\appsettings.json",
+              "RelativeToolTip": "CampAppAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-10T16:20:55.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Program.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\Program.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Program.cs",
+              "RelativeToolTip": "CampAppAPI\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAADwvzcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T16:25:36.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BuildingsController.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Controllers\\BuildingsController.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\Controllers\\BuildingsController.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Controllers\\BuildingsController.cs",
+              "RelativeToolTip": "CampAppAPI\\Controllers\\BuildingsController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T16:25:06.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SquadsController.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Controllers\\SquadsController.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\Controllers\\SquadsController.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Controllers\\SquadsController.cs",
+              "RelativeToolTip": "CampAppAPI\\Controllers\\SquadsController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAYwF0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T16:24:29.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CounselorsController.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Controllers\\CounselorsController.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\Controllers\\CounselorsController.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Controllers\\CounselorsController.cs",
+              "RelativeToolTip": "CampAppAPI\\Controllers\\CounselorsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T16:24:01.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CampAppAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAcwLAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T16:23:39.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BuildingDtos.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\DTOs\\BuildingDtos.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\DTOs\\BuildingDtos.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\DTOs\\BuildingDtos.cs",
+              "RelativeToolTip": "CampAppAPI\\DTOs\\BuildingDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T16:23:22.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SquadDtos.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\DTOs\\SquadDtos.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\DTOs\\SquadDtos.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\DTOs\\SquadDtos.cs",
+              "RelativeToolTip": "CampAppAPI\\DTOs\\SquadDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T16:23:12.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CounselorDtos.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\DTOs\\CounselorDtos.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\DTOs\\CounselorDtos.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\DTOs\\CounselorDtos.cs",
+              "RelativeToolTip": "CampAppAPI\\DTOs\\CounselorDtos.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T16:22:51.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\DTOs\\AuthDtos.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "CampAppAPI\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T16:22:40.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\Data\\DbInitializer.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "CampAppAPI\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T16:22:22.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CampAppAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T16:22:10.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Building.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Models\\Building.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\Models\\Building.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Models\\Building.cs",
+              "RelativeToolTip": "CampAppAPI\\Models\\Building.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T16:21:53.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Squad.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Models\\Squad.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\Models\\Squad.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Models\\Squad.cs",
+              "RelativeToolTip": "CampAppAPI\\Models\\Squad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T16:21:42.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Counselor.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Models\\Counselor.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\Models\\Counselor.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Models\\Counselor.cs",
+              "RelativeToolTip": "CampAppAPI\\Models\\Counselor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T16:21:30.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "CampAppAPI\\Models\\User.cs",
+              "ToolTip": "F:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\project c#\\CampAppAPI\\CampAppAPI\\Models\\User.cs",
+              "RelativeToolTip": "CampAppAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T16:21:17.811Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

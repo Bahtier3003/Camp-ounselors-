@@ -1,0 +1,149 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Лагерь: Вожатые - Список</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="manifest" href="/manifest.json">
+</head>
+<body>
+    <div class="app-container">
+        <div class="header">
+            <h1>🏕️ Лагерь: Вожатые</h1>
+            <div class="user-info">
+                <span id="userName"></span>
+                <button onclick="toggleTheme()" class="theme-toggle" title="Светлая/Темная тема">
+                    <span id="themeIcon">🌙</span>
+                </button>
+                <button onclick="toggleAccessibility()" class="accessibility-toggle" title="Режим для слабовидящих">
+                    👁️
+                </button>
+                <button onclick="logout()" class="btn-logout">Выйти</button>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <nav class="nav-menu">
+                <a href="/dashboard.html" class="nav-link">📊 Дашборд</a>
+                <a href="/buildings.html" class="nav-link">🏢 Корпуса</a>
+                <a href="/counselors.html" class="nav-link active">👥 Вожатые</a>
+                <a href="/reports.html" class="nav-link">📋 Отчеты</a>
+                <a href="/profile.html" class="nav-link">👤 Профиль</a>
+            </nav>
+        </nav>
+
+        <div class="content">
+            <div class="page-header">
+                <h2>👥 Управление вожатыми</h2>
+                <button class="btn-primary" onclick="showAddCounselorModal()">+ Добавить вожатого</button>
+            </div>
+
+            <div class="stats-bar">
+                <div class="stat-card" id="totalCount">Всего: 0</div>
+                <div class="stat-card free" id="freeCount">Свободны: 0</div>
+                <div class="stat-card assigned" id="assignedCount">Закреплены: 0</div>
+            </div>
+
+            <div class="toolbar">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="🔍 Поиск по ФИО..." onkeyup="filterCounselors()">
+                </div>
+                <div class="filter-box">
+                    <select id="statusFilter" onchange="filterCounselors()">
+                        <option value="all">Все</option>
+                        <option value="free">Свободен</option>
+                        <option value="assigned">Закреплен</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="counselorsList" class="counselors-grid">
+                <div class="loading">Загрузка...</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно добавления вожатого -->
+    <div id="addCounselorModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeAddCounselorModal()">&times;</span>
+            <h3>➕ Добавить вожатого</h3>
+            <div class="form-group">
+                <label>ФИО *</label>
+                <input type="text" id="counselorFullName" placeholder="Иванов Иван Иванович">
+            </div>
+            <div class="form-group">
+                <label>Телефон *</label>
+                <input type="tel" id="counselorPhone" placeholder="+7 999 123-45-67">
+            </div>
+            <div class="form-group">
+                <label>Должность</label>
+                <input type="text" id="counselorPosition" placeholder="Вожатый">
+            </div>
+            <div style="display: flex; gap: 10px; justify-content: flex-end;">
+                <button class="btn-secondary" onclick="closeAddCounselorModal()">Отмена</button>
+                <button class="btn-primary" onclick="addCounselor()">Добавить</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно редактирования вожатого -->
+    <div id="editCounselorModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeEditCounselorModal()">&times;</span>
+            <h3>✏️ Редактировать вожатого</h3>
+            <input type="hidden" id="editCounselorId">
+            <div class="form-group">
+                <label>ФИО *</label>
+                <input type="text" id="editCounselorFullName" placeholder="Введите ФИО">
+            </div>
+            <div class="form-group">
+                <label>Телефон *</label>
+                <input type="tel" id="editCounselorPhone" placeholder="+7 999 123-45-67">
+            </div>
+            <div class="form-group">
+                <label>Должность</label>
+                <input type="text" id="editCounselorPosition" placeholder="Вожатый">
+            </div>
+            <div style="display: flex; gap: 10px; justify-content: flex-end;">
+                <button class="btn-secondary" onclick="closeEditCounselorModal()">Отмена</button>
+                <button class="btn-primary" onclick="updateCounselor()">Сохранить</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно назначения в отряд -->
+    <div id="assignModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeAssignModal()">&times;</span>
+            <h3>Назначить вожатого в отряд</h3>
+            <p id="assignCounselorName"></p>
+            <div class="form-group">
+                <label>Выберите корпус</label>
+                <select id="assignBuilding" onchange="loadSquadsForAssign()">
+                    <option value="">-- Выберите корпус --</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Выберите этаж</label>
+                <select id="assignFloor" onchange="loadSquadsForAssign()">
+                    <option value="">-- Сначала выберите корпус --</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Выберите отряд</label>
+                <select id="assignSquad">
+                    <option value="">-- Выберите отряд --</option>
+                </select>
+            </div>
+            <button class="btn-primary" onclick="confirmAssign()">Назначить</button>
+            <button class="btn-secondary" onclick="closeAssignModal()">Отмена</button>
+        </div>
+    </div>
+
+    <script src="/js/auth.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/counselors.js"></script>
+</body>
+</html>
